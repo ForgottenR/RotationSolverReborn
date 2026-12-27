@@ -156,7 +156,7 @@ public sealed class RDM_Reborn : RedMageRotation
 			}
 		}
 
-		if (AccelerationPvE.EnoughLevel && !Meleecheck)
+		if (AccelerationPvE.EnoughLevel && !Meleecheck && !IsInMeleeCombo)
 		{
 			if (!CanMagickedSwordplay && !CanGrandImpact && !HasManafication && InCombat && HasHostilesInRange)
 			{
@@ -336,7 +336,7 @@ public sealed class RDM_Reborn : RedMageRotation
 			}
 		}
 
-		if (CanInstantCast || HasAccelerate)
+		if ((CanInstantCast || HasAccelerate) && !IsInMeleeCombo)
 		{
 			if (EnhancedAccelerationIiTrait.EnoughLevel)
 			{
