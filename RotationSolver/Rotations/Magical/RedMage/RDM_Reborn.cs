@@ -364,7 +364,7 @@ public sealed class RDM_Reborn : RedMageRotation
 
 			if (WhiteMana < BlackMana)
 			{
-				if (VeraeroIiiPvE.EnoughLevel && VeraeroIiiPvE.CanUse(out act, skipCastingCheck: HasAccelerate, usedUp: true) && BlackMana - WhiteMana != 6)
+				if (VeraeroIiiPvE.EnoughLevel && VeraeroIiiPvE.CanUse(out act, skipStatusProvideCheck: CanVerBoth, skipCastingCheck: HasAccelerate, usedUp: true) && BlackMana - WhiteMana != 6)
 				{
 					return true;
 				}
@@ -377,7 +377,7 @@ public sealed class RDM_Reborn : RedMageRotation
 
 			if (BlackMana < WhiteMana)
 			{
-				if (VerthunderIiiPvE.EnoughLevel && VerthunderIiiPvE.CanUse(out act, skipCastingCheck: HasAccelerate, usedUp: true) && WhiteMana - BlackMana != 6)
+				if (VerthunderIiiPvE.EnoughLevel && VerthunderIiiPvE.CanUse(out act, skipStatusProvideCheck: CanVerBoth, skipCastingCheck: HasAccelerate, usedUp: true) && WhiteMana - BlackMana != 6)
 				{
 					return true;
 				}
@@ -388,7 +388,7 @@ public sealed class RDM_Reborn : RedMageRotation
 				}
 			}
 
-			if (VerthunderIiiPvE.EnoughLevel && VerthunderIiiPvE.CanUse(out act, skipCastingCheck: HasAccelerate, usedUp: true))
+			if (VerthunderIiiPvE.EnoughLevel && VerthunderIiiPvE.CanUse(out act, skipStatusProvideCheck: CanVerBoth, skipCastingCheck: HasAccelerate, usedUp: true))
 			{
 				return true;
 			}
@@ -398,7 +398,7 @@ public sealed class RDM_Reborn : RedMageRotation
 				return true;
 			}
 
-			if (VeraeroIiiPvE.EnoughLevel && VeraeroIiiPvE.CanUse(out act, skipCastingCheck: HasAccelerate, usedUp: true))
+			if (VeraeroIiiPvE.EnoughLevel && VeraeroIiiPvE.CanUse(out act, skipStatusProvideCheck: CanVerBoth, skipCastingCheck: HasAccelerate, usedUp: true))
 			{
 				return true;
 			}
